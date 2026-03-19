@@ -1,0 +1,2 @@
+# Treding
+Treding otomatis
